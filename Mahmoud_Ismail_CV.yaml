@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Mahmoud Ismail
   location: Cairo, Egypt
@@ -11,9 +12,12 @@ cv:
       username: m7moud-mostafa
   sections:
     Summary:
-      - Fresh engineering graduate with hands-on experience in robotics and autonomous systems.
-        Achieved 3rd place globally in Shell Eco-marathon autonomous competition,
-        integrating mechanical with software to deliver real-world solutions.
+      # - Fresh engineering graduate with hands-on experience in robotics and autonomous systems.
+      #   Achieved 3rd place globally in Shell Eco-marathon autonomous competition,
+      #   integrating mechanical with software to deliver real-world solutions.
+      - Mechanical engineer bridging hardware, software and operations, with hands-on experience in robotics and autonomous systems.
+        Achieved 3rd place globally in Shell Eco-marathon autonomous competition, and gained industry exposure
+        across energy, manufacturing and supply chain.
 
     education:
       - institution: Cairo University
@@ -27,6 +31,23 @@ cv:
         highlights:
 
     experience:
+      - company: Future Of Egypt (Foreign Contracts Department)
+      # - company: Egyptian Air Force (Military Service)
+        position: Foreign Contracts Management
+        # summary: Military Service
+        date:
+        start_date: 2026-02
+        end_date: present
+        location: Egypt
+        # highlights:
+        #   - Built an **Excel-based ERP-like tracking system** implementing a **relational data model** per contract (supply, disbursement, invoices, ACIDs).
+        #   - Managed contract follow-up end-to-end, reviewing **invoices, shipments, ACID registrations** and payments; drafted official correspondence.
+        #   - Handled **LCs & bank guarantees**, including their **SWIFT messages (MT700, MT707, etc...)**.
+        #   - Standardized documentation & archiving with **advanced Excel/Word**, speeding up retrieval of high-volume records.
+        highlights:
+          - Built an **ERP-like tracking system** in Excel using a **relational data model** per contract.
+          - Followed up **invoices, shipments, ACIDs** & payments, and drafted official correspondence.
+          - Handled **LCs & bank guarantees**, including their **SWIFT messages (MT700, MT707, etc.)**.
       - company: Indomie Egypt
         position: Production Planning & Warehouse Intern
         date:
@@ -46,31 +67,32 @@ cv:
         location: Cairo University, Egypt
         # summary: A student-led racing team focused on the development of eco friendly racing vehicles.
         highlights:
-          - Directed 35+ engineers; built **ROS1 perception pipeline** and **CAN link** (Jetson–STM32).  
-          - Integrated **MATLAB/SolidWorks models** with URDF for ROS; enabled energy-efficient **velocity profiling**. 
-          - Deployed **CARLA-in-Docker** and automated workflows with **Python/Bash**, cutting integration time by 40%.  
-          - Achieved **3rd place globally** in Shell Eco-marathon Autonomous Programming Competition 2025.  
+          - Directed 35+ engineers; built **ROS1 perception pipeline** and **CAN link** (Jetson–STM32).
+          - Integrated **MATLAB/SolidWorks models** with URDF for ROS; enabled energy-efficient **velocity profiling**.
+          - Deployed **CARLA-in-Docker** and automated workflows with **Python/Bash**, cutting integration time by 40%.
+          - Achieved **3rd place globally** in Shell Eco-marathon Autonomous Programming Competition 2025.
       - company: ""
         position: Leader of Autonomous Development Team
         date:
         start_date: 2024-07
         end_date: 2025-01
-        location: 
+        location:
         summary:
         highlights:
-          - Recruited/mentored 23 engineers; shifted to **Agile**, reducing onboarding by 80%.  
+          - Recruited/mentored 23 engineers; shifted to **Agile**, reducing onboarding by 80%.
           - "Launched 3 projects: **system optimization, velocity-energy profiling, embedded integration**."
       - company: ""
         position: Member of Autonomous Development Control Team
         date:
         start_date: 2022-09
         end_date: 2024-07
-        location: 
+        location:
         summary:
         highlights:
           - Built ROS1 base for testing autonomous vehicle control algorithms.
-          - Applied **engine performance map** to automate driving parameter calculations for efficient cycles.  
-          - Implemented **PID (longitudinal)** & **Stanley (lateral)** controllers, boosting efficiency by 300%.  
+          - Applied **engine performance map** to automate driving parameter calculations for efficient cycles.
+          # - Implemented **PID (longitudinal)** & **Stanley (lateral)** controllers, boosting efficiency by 300%.
+          - Implemented **PID (longitudinal)** & **Stanley (lateral)** controllers, improving energy efficiency **3×**.
 
       - company: SLB Company (Schlumberger)
         position: Production Systems Intern
@@ -78,12 +100,14 @@ cv:
         start_date: 2024-07
         end_date: 2024-08
         location: 6th of October, Egypt
-        summary: Leading global provider of technology for reservoir characterization, drilling, production, and processing
+        # summary: Leading global provider of technology for reservoir characterization, drilling, production, and processing
+        # highlights:
+        #   - Worked with **cross-cultural teams** on casing strings & hydraulic liner hangers, for wellbore integrity.
+        #   - Gained hands-on knowledge of TRSCSSVs, bridge plugs, packers and subsea devices.
+        #   - Conducted electrical testing on **ESP motors & pumps**, **presented** results to managers.
         highlights:
-          - Worked with **cross-cultural teams** on casing strings & hydraulic liner hangers, for wellbore integrity.  
-          - Gained hands-on knowledge of TRSCSSVs, bridge plugs, packers and subsea devices.
-          - Conducted electrical testing on **ESP motors & pumps**, **presented** results to managers.  
- 
+          - Worked with **cross-cultural teams** on liner hangers, TRSCSSVs, packers & subsea completion devices.
+          - Conducted electrical testing on **ESP motors & pumps**, **presented** results to managers.
 
       - company: Egyptian Atomic Energy Authority
         position: Mechanical Engineering Intern
@@ -93,20 +117,21 @@ cv:
         location: Nasr City, Egypt
         # summary: National authority responsible for the development of nuclear energy applications
         highlights:
-          - Researched nuclear reactor designs and heat-transfer systems.  
+          - Researched nuclear reactor designs and heat-transfer systems.
           - Presented comparative analysis of reactor trade-offs to senior engineers.
-
+          # - Researched reactor designs & heat-transfer systems; presented trade-off analysis to senior engineers.
     projects:
       - name: Autonomous Tow Tractor - Graduation Project
         date:
         start_date: 2024-11
         end_date: 2025-07
         location:
-        summary: '*[https://github.com/GP-Autonomous-Tow-Tractor/tow_tractor_ws](https://github.com/GP-Autonomous-Tow-Tractor/tow_tractor_ws)*
-                  \n\nDesigned an autonomous tow tractor using ROS2 & real hardware for **material handling**.'
+        summary: |-
+          *[https://github.com/GP-Autonomous-Tow-Tractor/tow_tractor_ws](https://github.com/GP-Autonomous-Tow-Tractor/tow_tractor_ws)*
+          Designed an autonomous tow tractor using ROS2 & real hardware for **material handling**.
         highlights:
-          - Built **ROS2 system** integrating **Gazebo sim, Nav2, SLAM Toolbox** for navigation & mapping.  
-          - Modeled tractor with **URDF/Xacro**, implementing rear-wheel steering & differential drive.  
+          - Built **ROS2 system** integrating **Gazebo sim, Nav2, SLAM Toolbox** for navigation & mapping.
+          - Modeled tractor with **URDF/Xacro**, implementing rear-wheel steering & differential drive.
           - Developed **sensor drivers** (IMU, LiDAR, encoders, camera) with Kalman filter for odometry.
 
       - name: Autonomous Vehicle Traffic-Aware Control System - Shell Eco Racing Team
@@ -114,11 +139,12 @@ cv:
         start_date:
         end_date:
         location:
-        summary: '*[https://www.youtube.com/watch?v=0uErVfB_nWY](https://www.youtube.com/watch?v=0uErVfB_nWY)*
-                  \n\nTraffic-aware path planning & control for autonomous vehicles.'
+        summary: |-
+          *[https://www.youtube.com/watch?v=0uErVfB_nWY](https://www.youtube.com/watch?v=0uErVfB_nWY)*
+          Traffic-aware path planning & control for autonomous vehicles.
         highlights:
-          - Designed **traffic logic** in ROS with real-time path planning & collision avoidance.  
-          - Enhanced control with **longitudinal/lateral controllers** for dynamic responses.  
+          - Designed **traffic logic** in ROS with real-time path planning & collision avoidance.
+          - Enhanced control with **longitudinal/lateral controllers** for dynamic responses.
 
 
       - name: Hardware Python Library - Graduation Project, Shell Eco Racing Team
@@ -126,23 +152,25 @@ cv:
         start_date:
         end_date:
         location:
-        summary: '*[https://github.com/m7moud-mostafa/hardware](https://github.com/m7moud-mostafa/hardware)*\n\n
-                Python library for modular sensor & actuator integration on embedded robotics platforms.'
+        summary: |-
+          *[https://github.com/m7moud-mostafa/hardware](https://github.com/m7moud-mostafa/hardware)*
+          Python library for modular sensor & actuator integration on embedded robotics platforms.
         highlights:
           - Designed an **OOP Python library** with Serial, SPI & CAN drivers for **Raspberry Pi, Jetson Xavier**
-          - Implemented low-level **buffering, framing, error handling** and high-level sensor/actuator APIs.  
-          - Provided extensible interfaces with **logging, connection mgmt, auto message handling**. 
+          - Implemented low-level **buffering, framing, error handling** and high-level sensor/actuator APIs.
+          - Provided extensible interfaces with **logging, connection mgmt, auto message handling**.
 
       - name: Bash Shell Interpreter - ALX
         date: 2024-03
         start_date:
         end_date:
         location:
-        summary: '*[https://github.com/m7moud-mostafa/simple_shell](https://github.com/m7moud-mostafa/simple_shell)*\n\n
-                  UNIX command line interpreter project in C.'
+        summary: |-
+          *[https://github.com/m7moud-mostafa/simple_shell](https://github.com/m7moud-mostafa/simple_shell)*
+          UNIX command line interpreter project in C.
         highlights:
-          - Developed a practical **UNIX shell** supporting **interactive & non-interactive modes**.  
-          - Integrated system calls to manage processes, environment variables, and program execution.  
+          - Developed a practical **UNIX shell** supporting **interactive & non-interactive modes**.
+          - Integrated system calls to manage processes, environment variables, and program execution.
           - Implemented built-in functions with argument parsing and PATH command execution, achieving 120% project score.
 
       - name: Autonomous Vehicle Control ROS Package - Shell Eco Racing Team
@@ -152,8 +180,8 @@ cv:
         location:
         summary: Control system for Shell Eco-racing vehicle.
         highlights:
-          - Developed **PID + Stanley controllers** in ROS, boosting energy efficiency **3×**.  
-          - Tested system in **CARLA Simulator** with Python/Linux integration.  
+          - Developed **PID + Stanley controllers** in ROS, boosting energy efficiency **3×**.
+          - Tested system in **CARLA Simulator** with Python/Linux integration.
 
       - name: Energy Performance Evaluation ROS Package - Shell Eco Racing Team
         date: 2024-01
@@ -162,8 +190,8 @@ cv:
         location:
         summary: ROS package for vehicle energy metrics.
         highlights:
-          - Built ROS package for **efficiency & distance analysis** using Python + CARLA.  
-          - Enabled **real-time monitoring, data logging, Matlab analysis** for performance evaluation.  
+          - Built ROS package for **efficiency & distance analysis** using Python + CARLA.
+          - Enabled **real-time monitoring, data logging, Matlab analysis** for performance evaluation.
 
       - name: Designing Mechanical Press Machine - Mechanical Design Project
         date: 2023-04
@@ -172,8 +200,8 @@ cv:
         location:
         summary: '*[https://drive.google.com/drive/folders/1-v-dgZtKch2yg0wYo3KupjW7MLcKM4Bl](https://drive.google.com/drive/folders/1-v-dgZtKch2yg0wYo3KupjW7MLcKM4Bl)*'
         highlights:
-          - Designed **CAD assembly** in SolidWorks; performed **motion study & FEA safety checks**.  
-          - Produced exploded views & working drawings for manufacturing.  
+          - Designed **CAD assembly** in SolidWorks; performed **motion study & FEA safety checks**.
+          - Produced exploded views & working drawings for manufacturing.
 
     skills:
       - label: Programming
@@ -182,8 +210,12 @@ cv:
         details: ROS 1, ROS 2, Gazebo, CARLA, Nav2, Microsoft Planner, Microsoft Office, SolidWorks, MATLAB, Linux OS, Jetson Xavier, Raspberry Pi, Arduino, Serial, CAN
       - label: Concepts
         details: Autonomous Navigation, Control Systems, Data Analysis, OOP, Data Structures, Sensor Fusion, SLAM, State Estimation
+      - label: Business
+        details: Supply Chain, Linear Programming, Contract Management, Trade Finance (LCs, Bank Guarantees, SWIFT MT7xx)
       - label: Soft Skills
         details: Leadership, Team Collaboration, Adaptability, Problem-Solving, Presentation, Communication, Attention to Detail, Agile, Fast Learner
+      - label: Soft Skills
+        details: Leadership, Team Collaboration, Problem-Solving, Presentation, Communication, Agile
       - label: Languages
         details: English, Arabic
 
@@ -195,26 +227,52 @@ cv:
       - bullet: Software Engineering Program - ALX
       - bullet: Git and GitHub - Google, Coursera
       - bullet: Machine Design - Georgia Institute of Technology, Coursera
+      # - bullet: State Estimation and Localization & Introduction to Self-Driving Cars - University of Toronto, Coursera
+      # - bullet: Supervised Machine Learning - Stanford Online, Coursera
+      # - bullet: Data Analysis Professional Nanodegree - FWD, Udacity
+      # - bullet: Software Engineering Program - ALX
+      # - bullet: Machine Design - Georgia Institute of Technology; Git and GitHub - Google, Coursera
 
     extracurricular_activities:
+      # - company: Ministry of Youth and Sports, Egypt
+      #   position: COP27 Organizer
+      #   date:
+      #   start_date: 2022-09
+      #   end_date: 2022-11
+      #   location: Egypt
+      #   highlights:
+      #     - Volunteered as part of the youth team organizing the UN COP27 Climate Summit in Egypt.
+      #     - Supported event logistics and served as an on-ground organizer during the conference.
       - company: Ministry of Youth and Sports, Egypt
-        position: COP27 Organizer 
+        position: COP27 Organizer
         date:
         start_date: 2022-09
         end_date: 2022-11
         location: Egypt
         highlights:
-          - Volunteered as part of the youth team organizing the UN COP27 Climate Summit in Egypt.
-          - Supported event logistics and served as an on-ground organizer during the conference.
+          - Volunteered in the youth team organizing the UN COP27 Climate Summit, supporting on-ground logistics.
+          # - Volunteered in the youth team organizing the UN COP27 Climate Summit.
+          # - Supported event logistics as an on-ground organizer.
+
       - company: Technical Center for Career Development (TCCD)
-        position: Graphic Designer 
+        position: Graphic Designer
         date:
         start_date: 2021-09
         end_date: 2022-07
         location: Cairo University, Egypt
         highlights:
-          - Created tens of posters and designs using Photoshop and Illustrator to elevate social media advertising efforts.
-          - Coordinated 5 technical events such as Math Day and Job Fair events.
+          - Designed social media posters (Photoshop, Illustrator) and coordinated 5 technical events incl. Job Fair.
+          # - Designed social media posters using Photoshop and Illustrator.
+          # - Coordinated 5 technical events such as Math Day and Job Fair.
+      # - company: Technical Center for Career Development (TCCD)
+      #   position: Graphic Designer
+      #   date:
+      #   start_date: 2021-09
+      #   end_date: 2022-07
+      #   location: Cairo University, Egypt
+      #   highlights:
+      #     - Created tens of posters and designs using Photoshop and Illustrator to elevate social media advertising efforts.
+      #     - Coordinated 5 technical events such as Math Day and Job Fair events.
 
     # numbered_entries:
     #   - number: This is a numbered entry.
@@ -229,150 +287,185 @@ design:
   theme: sb2nov
   page:
     size: a4
-    top_margin: 1cm
-    bottom_margin: 1cm
-    left_margin: 1.1cm
-    right_margin: 1.1cm
-    show_page_numbering: false
-    show_last_updated_date: false
-  colors:
-    text: rgb(0, 0, 0)
-    name: rgb(0, 0, 0)
-    connections: rgb(0, 0, 0)
-    section_titles: rgb(0, 0, 0)
-    links: rgb(0, 79, 144)
-    last_updated_date_and_page_numbering: rgb(128, 128, 128)
-  text:
-    font_family: New Computer Modern
-    font_size: 10pt
-    leading: 0.6em
-    alignment: justified
-    date_and_location_column_alignment: right
-  links:
-    underline: false
-    use_external_link_icon: true
-  header:
-    name_font_family: New Computer Modern
-    name_font_size: 30pt
-    name_bold: true
-    photo_width: 3.5cm
-    vertical_space_between_name_and_connections: 0.4cm
-    vertical_space_between_connections_and_first_section: 0.4cm
-    horizontal_space_between_connections: 0.5cm
-    connections_font_family: New Computer Modern
-    separator_between_connections: ''
-    use_icons_for_connections: true
-    alignment: center
+    top_margin: 0.2in
+    bottom_margin: 0.3in
+    left_margin: 0.4in
+    right_margin: 0.4in
+    show_footer: false
+    show_top_note: false
+  # colors:
+  #   body: rgb(0, 0, 0)
+  #   name: rgb(0, 79, 144)
+  #   headline: rgb(0, 79, 144)
+  #   connections: rgb(0, 79, 144)
+  #   section_titles: rgb(0, 79, 144)
+  #   links: rgb(0, 79, 144)
+  #   footer: rgb(128, 128, 128)
+  #   top_note: rgb(128, 128, 128)
+  typography:
+    line_spacing: 0.6em
+  #   alignment: justified
+  #   date_and_location_column_alignment: right
+  #   font_family:
+  #     body: Source Sans 3
+  #     name: Source Sans 3
+  #     headline: Source Sans 3
+  #     connections: Source Sans 3
+  #     section_titles: Source Sans 3
+  #   font_size:
+  #     body: 10pt
+  #     name: 30pt
+  #     headline: 10pt
+  #     connections: 10pt
+  #     section_titles: 1.4em
+  #   small_caps:
+  #     name: false
+  #     headline: false
+  #     connections: false
+  #     section_titles: false
+  #   bold:
+  #     name: true
+  #     headline: false
+  #     connections: false
+  #     section_titles: true
+  # links:
+  #   underline: false
+  #   show_external_link_icon: false
+  # header:
+  #   alignment: center
+  #   photo_width: 3.5cm
+  #   photo_position: left
+  #   photo_space_left: 0.4cm
+  #   photo_space_right: 0.4cm
+  #   space_below_name: 0.7cm
+  #   space_below_headline: 0.7cm
+  #   space_below_connections: 0.7cm
+  #   connections:
+  #     phone_number_format: national
+  #     hyperlink: true
+  #     show_icons: true
+  #     display_urls_instead_of_usernames: false
+  #     separator: ''
+  #     space_between_connections: 0.5cm
   section_titles:
-    type: with-parial-line
-    font_family: New Computer Modern
-    font_size: 1.4em
-    bold: true
-    small_caps: false
-    line_thickness: 0.5pt
-    vertical_space_above: 0.5cm
-    vertical_space_below: 0.2cm
-    line_type: with-full-line
-  entries:
-    date_and_location_width: 4.15cm
-    left_and_right_margin: 0.2cm
-    horizontal_space_between_columns: 0.1cm
-    vertical_space_between_entries: 1.2em
-    allow_page_break_in_sections: true
-    allow_page_break_in_entries: false
-    short_second_row: false
-    show_time_spans_in: []
-  highlights:
-    bullet: ◦
-    top_margin: 0.2cm
-    left_margin: 0.4cm
-    vertical_space_between_highlights: 0.15cm
-    horizontal_space_between_bullet_and_highlight: 0.5em
-    summary_left_margin: 0cm
-  entry_types:
-    one_line_entry:
-      template: '**LABEL:** DETAILS'
-    education_entry:
-      main_column_first_row_template: |-
-        **INSTITUTION**
-        *DEGREE of AREA*
-      degree_column_template:
-      degree_column_width: 1cm
-      main_column_second_row_template: |-
-        SUMMARY
-        HIGHLIGHTS
-      date_and_location_column_template: |-
-        *LOCATION*
-        *DATE*
-    normal_entry:
-      main_column_first_row_template: '**NAME**'
-      main_column_second_row_template: |-
-        SUMMARY
-        HIGHLIGHTS
-      date_and_location_column_template: |-
-        *LOCATION*
-        *DATE*
-    experience_entry:
-      main_column_first_row_template: |-
-        **COMPANY**
-        *POSITION*
-      main_column_second_row_template: |-
-        SUMMARY
-        HIGHLIGHTS
-      date_and_location_column_template: |-
-        *LOCATION*
-        *DATE*
-    publication_entry:
-      main_column_first_row_template: '**TITLE**'
-      main_column_second_row_template: |-
-        AUTHORS
-        URL (JOURNAL)
-      main_column_second_row_without_journal_template: |-
-        AUTHORS
-        URL
-      main_column_second_row_without_url_template: |-
-        AUTHORS
-        JOURNAL
-      date_and_location_column_template: DATE
+  #   type: with_partial_line
+  #   line_thickness: 0.5pt
+    space_above: 0.3cm
+    space_below: 0.3cm
+  sections:
+  #   allow_page_break: true
+    space_between_regular_entries: 0.3em
+  #   space_between_text_based_entries: 0.3em
+  #   show_time_spans_in:
+  #     - experience
+  # entries:
+  #   date_and_location_width: 4.15cm
+  #   side_space: 0.2cm
+  #   space_between_columns: 0.1cm
+  #   allow_page_break: false
+  #   short_second_row: true
+  #   degree_width: 1cm
+  #   summary:
+  #     space_above: 0cm
+  #     space_left: 0cm
+  #   highlights:
+  #     bullet: •
+  #     nested_bullet: •
+  #     space_left: 0.15cm
+  #     space_above: 0cm
+  #     space_between_items: 0cm
+      # space_between_bullet_and_text: 0.4em
+  # templates:
+  #   footer: '*NAME -- PAGE_NUMBER/TOTAL_PAGES*'
+  #   top_note: '*LAST_UPDATED CURRENT_DATE*'
+  #   single_date: MONTH_ABBREVIATION YEAR
+  #   date_range: START_DATE – END_DATE
+  #   time_span: HOW_MANY_YEARS YEARS HOW_MANY_MONTHS MONTHS
+  #   one_line_entry:
+  #     main_column: '**LABEL:** DETAILS'
+  #   education_entry:
+  #     main_column: |-
+  #       **INSTITUTION**, AREA
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     degree_column: '**DEGREE**'
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   normal_entry:
+  #     main_column: |-
+  #       **NAME**
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   experience_entry:
+  #     main_column: |-
+  #       **COMPANY**, POSITION
+  #       SUMMARY
+  #       HIGHLIGHTS
+  #     date_and_location_column: |-
+  #       LOCATION
+  #       DATE
+  #   publication_entry:
+  #     main_column: |-
+  #       **TITLE**
+  #       SUMMARY
+  #       AUTHORS
+  #       URL (JOURNAL)
+  #     date_and_location_column: DATE
 locale:
-  language: en
-  phone_number_format: national
-  page_numbering_template: NAME - Page PAGE_NUMBER of TOTAL_PAGES
-  last_updated_date_template: Last updated in TODAY
-  date_template: MONTH_ABBREVIATION YEAR
-  month: month
-  months: months
-  year: year
-  years: years
-  present: present
-  to: –
-  abbreviations_for_months:
-    - Jan
-    - Feb
-    - Mar
-    - Apr
-    - May
-    - Jun
-    - Jul
-    - Aug
-    - Sep
-    - Oct
-    - Nov
-    - Dec
-  full_names_of_months:
-    - January
-    - February
-    - March
-    - April
-    - May
-    - June
-    - July
-    - August
-    - September
-    - October
-    - November
-    - December
-rendercv_settings:
-  date: '2025-08-20'
+  language: english
+  # last_updated: Last updated in
+  # month: month
+  # months: months
+  # year: year
+  # years: years
+  # present: present
+  # phrases:
+  #   degree_with_area: DEGREE in AREA
+  # month_abbreviations:
+  #   - Jan
+  #   - Feb
+  #   - Mar
+  #   - Apr
+  #   - May
+  #   - June
+  #   - July
+  #   - Aug
+  #   - Sept
+  #   - Oct
+  #   - Nov
+  #   - Dec
+  # month_names:
+  #   - January
+  #   - February
+  #   - March
+  #   - April
+  #   - May
+  #   - June
+  #   - July
+  #   - August
+  #   - September
+  #   - October
+  #   - November
+  #   - December
+settings:
+  current_date: today
   render_command:
+    output_folder: rendercv_output
+    design:
+    locale:
+    typst_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.typ
+    pdf_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.pdf
+    markdown_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.md
+    html_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.html
+    png_path: OUTPUT_FOLDER/NAME_IN_SNAKE_CASE_CV.png
+    dont_generate_markdown: false
+    dont_generate_html: false
+    dont_generate_typst: false
+    dont_generate_pdf: false
+    dont_generate_png: false
   bold_keywords: []
+  pdf_title: NAME - CV

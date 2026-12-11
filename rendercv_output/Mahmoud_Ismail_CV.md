@@ -28,13 +28,15 @@ Mechanical engineer bridging hardware, software and operations, with hands-on ex
 
 *Feb 2026 – present*
 
-*Future Of Egypt (Foreign Contracts Department)*
+*Future of Egypt for Sustainable Development (Foreign Contracts Department)*
 
-- Built an **ERP-like tracking system** in Excel using a **relational data model** per contract.
+- Built an **ERP-like tracking system** in Excel using a **relational data model** for **large strategic contracts**.
 
-- Followed up **invoices, shipments, ACIDs** & payments, and drafted official correspondence.
+- Followed up contract **supply and disbursement**, and drafted official correspondence on contract matters.
 
-- Handled **LCs & bank guarantees**, including their **SWIFT messages (MT700, MT707, etc.)**.
+- Managed **logistics** from **ACID** & **Incoterms** to **shipping documents** review & **payment**, until end-user delivery.
+
+- Handled **LCs (UCP 600)** and **bank guarantees (URDG 758)**, including resolving **bank discrepancies** on LCs.
 
 
 

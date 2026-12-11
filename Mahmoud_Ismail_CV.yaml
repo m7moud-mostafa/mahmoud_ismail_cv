@@ -31,7 +31,7 @@ cv:
         highlights:
 
     experience:
-      - company: Future Of Egypt (Foreign Contracts Department)
+      - company: Future of Egypt for Sustainable Development (Foreign Contracts Department)
       # - company: Egyptian Air Force (Military Service)
         position: Foreign Contracts Management
         # summary: Military Service
@@ -40,14 +40,14 @@ cv:
         end_date: present
         location: Egypt
         # highlights:
-        #   - Built an **Excel-based ERP-like tracking system** implementing a **relational data model** per contract (supply, disbursement, invoices, ACIDs).
-        #   - Managed contract follow-up end-to-end, reviewing **invoices, shipments, ACID registrations** and payments; drafted official correspondence.
-        #   - Handled **LCs & bank guarantees**, including their **SWIFT messages (MT700, MT707, etc...)**.
-        #   - Standardized documentation & archiving with **advanced Excel/Word**, speeding up retrieval of high-volume records.
+          # - Built an **ERP-like tracking system** in Excel using a **relational data model** per contract.
+          # - Followed up **invoices, shipments, ACIDs** & payments, and drafted official correspondence.
+          # - Handled **LCs & bank guarantees**, including their **SWIFT messages (MT700, MT707, etc.)**.
         highlights:
-          - Built an **ERP-like tracking system** in Excel using a **relational data model** per contract.
-          - Followed up **invoices, shipments, ACIDs** & payments, and drafted official correspondence.
-          - Handled **LCs & bank guarantees**, including their **SWIFT messages (MT700, MT707, etc.)**.
+          - Built an **ERP-like tracking system** in Excel using a **relational data model** for **large strategic contracts**.
+          - Followed up contract **supply and disbursement**, and drafted official correspondence on contract matters.
+          - Managed **logistics** from **ACID** & **Incoterms** to **shipping documents** review & **payment**, until end-user delivery.
+          - Handled **LCs (UCP 600)** and **bank guarantees (URDG 758)**, including resolving **bank discrepancies** on LCs.
       - company: Indomie Egypt
         position: Production Planning & Warehouse Intern
         date:
@@ -288,18 +288,18 @@ design:
   page:
     size: a4
     top_margin: 0.2in
-    bottom_margin: 0.3in
+    bottom_margin: 0.2in
     left_margin: 0.4in
     right_margin: 0.4in
     show_footer: false
     show_top_note: false
-  # colors:
+  colors:
   #   body: rgb(0, 0, 0)
   #   name: rgb(0, 79, 144)
   #   headline: rgb(0, 79, 144)
   #   connections: rgb(0, 79, 144)
   #   section_titles: rgb(0, 79, 144)
-  #   links: rgb(0, 79, 144)
+    links: rgb(0, 79, 144)
   #   footer: rgb(128, 128, 128)
   #   top_note: rgb(128, 128, 128)
   typography:

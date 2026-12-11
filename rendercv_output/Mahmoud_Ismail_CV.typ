@@ -11,7 +11,7 @@
   text-direction: ltr,
   page-size: "a4",
   page-top-margin: 0.2in,
-  page-bottom-margin: 0.3in,
+  page-bottom-margin: 0.2in,
   page-left-margin: 0.4in,
   page-right-margin: 0.4in,
   page-show-footer: false,
@@ -21,7 +21,7 @@
   colors-headline: rgb(0, 0, 0),
   colors-connections: rgb(0, 0, 0),
   colors-section-titles: rgb(0, 0, 0),
-  colors-links: rgb(0, 0, 0),
+  colors-links: rgb(0, 79, 144),
   colors-footer: rgb(128, 128, 128),
   colors-top-note: rgb(128, 128, 128),
   typography-line-spacing: 0.6em,
@@ -126,7 +126,7 @@ Mechanical engineer bridging hardware, software and operations, with hands-on ex
   [
     #strong[Foreign Contracts Management]
 
-    #emph[Future Of Egypt (Foreign Contracts Department)]
+    #emph[Future of Egypt for Sustainable Development (Foreign Contracts Department)]
 
   ],
   [
@@ -136,11 +136,13 @@ Mechanical engineer bridging hardware, software and operations, with hands-on ex
 
   ],
   main-column-second-row: [
-    - Built an #strong[ERP-like tracking system] in Excel using a #strong[relational data model] per contract.
+    - Built an #strong[ERP-like tracking system] in Excel using a #strong[relational data model] for #strong[large strategic contracts].
 
-    - Followed up #strong[invoices, shipments, ACIDs] & payments, and drafted official correspondence.
+    - Followed up contract #strong[supply and disbursement], and drafted official correspondence on contract matters.
 
-    - Handled #strong[LCs & bank guarantees], including their #strong[SWIFT messages (MT700, MT707, etc.)].
+    - Managed #strong[logistics] from #strong[ACID] & #strong[Incoterms] to #strong[shipping documents] review & #strong[payment], until end-user delivery.
+
+    - Handled #strong[LCs (UCP 600)] and #strong[bank guarantees (URDG 758)], including resolving #strong[bank discrepancies] on LCs.
 
   ],
 )
